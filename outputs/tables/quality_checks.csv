@@ -1,0 +1,9 @@
+check_name,bad_rows
+"row count is not 64,000",0
+unknown arm,0
+missing value,0
+flag is not 0 or 1,0
+bought without visiting,0
+spend without a purchase,0
+purchase without spend,0
+no past category,0

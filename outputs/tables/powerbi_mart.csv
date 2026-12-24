@@ -1,0 +1,238 @@
+arm,past_spend_order,past_spend_band,past_category,customer_type,channel,customers,visitors,buyers,revenue,spend_squared
+Control,1,$0 - $100,Mens only,Existing,Phone,957,91,8,1247.91,375230.9599
+Control,1,$0 - $100,Mens only,Existing,Web,935,117,5,429.12,46508.1158
+Control,1,$0 - $100,Mens only,New,Phone,991,40,0,0.0,0.0
+Control,1,$0 - $100,Mens only,New,Web,946,72,0,0.0,0.0
+Control,1,$0 - $100,Womens only,Existing,Phone,922,103,5,535.11,84069.1745
+Control,1,$0 - $100,Womens only,Existing,Web,989,127,7,1208.22,353004.8232
+Control,1,$0 - $100,Womens only,New,Phone,949,35,2,126.87,10285.1345
+Control,1,$0 - $100,Womens only,New,Web,923,61,5,387.36,39691.5572
+Control,2,$100 - $200,Mens only,Existing,Phone,627,79,5,421.63,49783.7005
+Control,2,$100 - $200,Mens only,Existing,Web,685,88,3,293.33,31524.2763
+Control,2,$100 - $200,Mens only,New,Phone,608,22,1,188.21,35423.0041
+Control,2,$100 - $200,Mens only,New,Web,544,46,1,91.92,8449.2864
+Control,2,$100 - $200,Womens only,Existing,Phone,624,58,3,287.26,28181.6494
+Control,2,$100 - $200,Womens only,Existing,Web,681,88,4,451.33,79654.8739
+Control,2,$100 - $200,Womens only,New,Phone,546,21,1,158.96,25268.2816
+Control,2,$100 - $200,Womens only,New,Web,521,38,2,152.48,12616.0904
+Control,3,$200 - $350,Both,Existing,Multichannel,102,19,1,328.36,107820.2896
+Control,3,$200 - $350,Both,Existing,Phone,195,34,0,0.0,0.0
+Control,3,$200 - $350,Both,Existing,Web,208,48,0,0.0,0.0
+Control,3,$200 - $350,Both,New,Multichannel,60,7,1,96.28,9269.8384
+Control,3,$200 - $350,Both,New,Phone,107,14,0,0.0,0.0
+Control,3,$200 - $350,Both,New,Web,118,13,1,444.92,197953.8064
+Control,3,$200 - $350,Mens only,Existing,Multichannel,223,31,1,29.99,899.4001
+Control,3,$200 - $350,Mens only,Existing,Phone,397,50,3,648.98,141908.4442
+Control,3,$200 - $350,Mens only,Existing,Web,439,71,10,1449.19,394259.0407
+Control,3,$200 - $350,Mens only,New,Multichannel,135,7,0,0.0,0.0
+Control,3,$200 - $350,Mens only,New,Phone,221,18,2,142.12,10387.5274
+Control,3,$200 - $350,Mens only,New,Web,204,16,0,0.0,0.0
+Control,3,$200 - $350,Womens only,Existing,Multichannel,206,21,1,46.77,2187.4329
+Control,3,$200 - $350,Womens only,Existing,Phone,415,53,5,256.68,16536.372
+Control,3,$200 - $350,Womens only,Existing,Web,383,72,2,299.29,56922.5141
+Control,3,$200 - $350,Womens only,New,Multichannel,127,7,1,29.99,899.4001
+Control,3,$200 - $350,Womens only,New,Phone,267,14,0,0.0,0.0
+Control,3,$200 - $350,Womens only,New,Web,237,16,0,0.0,0.0
+Control,4,$350 - $500,Both,Existing,Multichannel,111,23,0,0.0,0.0
+Control,4,$350 - $500,Both,Existing,Phone,123,25,2,487.1,147279.8098
+Control,4,$350 - $500,Both,Existing,Web,93,21,1,78.17,6110.5489
+Control,4,$350 - $500,Both,New,Multichannel,42,2,0,0.0,0.0
+Control,4,$350 - $500,Both,New,Phone,24,6,1,29.99,899.4001
+Control,4,$350 - $500,Both,New,Web,31,8,2,59.98,1798.8002
+Control,4,$350 - $500,Mens only,Existing,Multichannel,220,38,4,462.91,83110.0651
+Control,4,$350 - $500,Mens only,Existing,Phone,218,28,4,390.89,45416.7157
+Control,4,$350 - $500,Mens only,Existing,Web,216,36,1,119.31,14234.8761
+Control,4,$350 - $500,Mens only,New,Multichannel,54,4,0,0.0,0.0
+Control,4,$350 - $500,Mens only,New,Phone,62,3,0,0.0,0.0
+Control,4,$350 - $500,Mens only,New,Web,79,9,0,0.0,0.0
+Control,4,$350 - $500,Womens only,Existing,Multichannel,200,30,2,204.43,25868.8489
+Control,4,$350 - $500,Womens only,Existing,Phone,220,29,1,29.99,899.4001
+Control,4,$350 - $500,Womens only,Existing,Web,222,39,4,219.03,14360.8871
+Control,4,$350 - $500,Womens only,New,Multichannel,74,5,1,34.02,1157.3604
+Control,4,$350 - $500,Womens only,New,Phone,59,6,0,0.0,0.0
+Control,4,$350 - $500,Womens only,New,Web,76,7,1,29.99,899.4001
+Control,5,$500 - $750,Both,New,Multichannel,198,33,1,90.42,8175.7764
+Control,5,$500 - $750,Both,New,Phone,156,22,2,161.36,16342.9106
+Control,5,$500 - $750,Both,New,Web,166,26,3,387.66,50969.225
+Control,5,$500 - $750,Mens only,New,Multichannel,214,18,1,38.85,1509.3225
+Control,5,$500 - $750,Mens only,New,Phone,169,9,0,0.0,0.0
+Control,5,$500 - $750,Mens only,New,Web,197,24,0,0.0,0.0
+Control,5,$500 - $750,Womens only,New,Multichannel,212,22,1,50.29,2529.0841
+Control,5,$500 - $750,Womens only,New,Phone,178,12,0,0.0,0.0
+Control,5,$500 - $750,Womens only,New,Web,162,15,1,161.61,26117.7921
+Control,6,"$750 - $1,000",Both,New,Multichannel,104,17,1,36.89,1360.8721
+Control,6,"$750 - $1,000",Both,New,Phone,72,13,0,0.0,0.0
+Control,6,"$750 - $1,000",Both,New,Web,53,10,0,0.0,0.0
+Control,6,"$750 - $1,000",Mens only,New,Multichannel,83,10,0,0.0,0.0
+Control,6,"$750 - $1,000",Mens only,New,Phone,53,9,2,180.52,16293.9274
+Control,6,"$750 - $1,000",Mens only,New,Web,59,16,0,0.0,0.0
+Control,6,"$750 - $1,000",Womens only,New,Multichannel,69,7,0,0.0,0.0
+Control,6,"$750 - $1,000",Womens only,New,Phone,53,5,0,0.0,0.0
+Control,6,"$750 - $1,000",Womens only,New,Web,76,9,0,0.0,0.0
+Control,7,"$1,000 +",Both,New,Multichannel,78,21,1,86.78,7530.7684
+Control,7,"$1,000 +",Both,New,Phone,52,11,2,218.23,23837.7277
+Control,7,"$1,000 +",Both,New,Web,56,15,1,29.99,899.4001
+Control,7,"$1,000 +",Mens only,New,Multichannel,42,6,1,68.64,4711.4496
+Control,7,"$1,000 +",Mens only,New,Phone,24,1,1,499.0,249001.0
+Control,7,"$1,000 +",Mens only,New,Web,36,3,0,0.0,0.0
+Control,7,"$1,000 +",Womens only,New,Multichannel,52,7,0,0.0,0.0
+Control,7,"$1,000 +",Womens only,New,Phone,38,2,0,0.0,0.0
+Control,7,"$1,000 +",Womens only,New,Web,38,3,0,0.0,0.0
+Mens email,1,$0 - $100,Mens only,Existing,Phone,952,177,10,553.26,39520.0658
+Mens email,1,$0 - $100,Mens only,Existing,Web,1009,217,12,1667.78,479957.858
+Mens email,1,$0 - $100,Mens only,New,Phone,959,101,8,1466.22,394957.2054
+Mens email,1,$0 - $100,Mens only,New,Web,969,115,11,1605.92,448535.7892
+Mens email,1,$0 - $100,Womens only,Existing,Phone,938,152,6,597.32,81882.4918
+Mens email,1,$0 - $100,Womens only,Existing,Web,976,188,12,1454.97,333172.3413
+Mens email,1,$0 - $100,Womens only,New,Phone,947,98,3,90.92,2756.0838
+Mens email,1,$0 - $100,Womens only,New,Web,974,137,9,713.79,104418.2059
+Mens email,2,$100 - $200,Mens only,Existing,Phone,604,98,6,540.34,58427.4952
+Mens email,2,$100 - $200,Mens only,Existing,Web,612,116,6,368.77,28282.0323
+Mens email,2,$100 - $200,Mens only,New,Phone,536,45,3,759.9,303219.8282
+Mens email,2,$100 - $200,Mens only,New,Web,544,85,6,983.17,253744.4891
+Mens email,2,$100 - $200,Womens only,Existing,Phone,597,119,6,535.92,68111.7806
+Mens email,2,$100 - $200,Womens only,Existing,Web,672,143,7,1380.86,421824.91
+Mens email,2,$100 - $200,Womens only,New,Phone,579,69,5,572.09,80032.4829
+Mens email,2,$100 - $200,Womens only,New,Web,547,76,3,146.38,7180.8022
+Mens email,3,$200 - $350,Both,Existing,Multichannel,118,35,4,169.88,9083.8084
+Mens email,3,$200 - $350,Both,Existing,Phone,215,75,8,1358.05,376534.4637
+Mens email,3,$200 - $350,Both,Existing,Web,227,82,3,453.41,156585.9651
+Mens email,3,$200 - $350,Both,New,Multichannel,57,13,1,421.76,177881.4976
+Mens email,3,$200 - $350,Both,New,Phone,123,32,0,0.0,0.0
+Mens email,3,$200 - $350,Both,New,Web,124,41,3,348.01,54251.7141
+Mens email,3,$200 - $350,Mens only,Existing,Multichannel,199,46,2,62.45,1951.9417
+Mens email,3,$200 - $350,Mens only,Existing,Phone,416,72,6,540.55,70697.7323
+Mens email,3,$200 - $350,Mens only,Existing,Web,429,108,9,950.16,204973.6214
+Mens email,3,$200 - $350,Mens only,New,Multichannel,120,10,0,0.0,0.0
+Mens email,3,$200 - $350,Mens only,New,Phone,219,32,4,251.67,26197.0283
+Mens email,3,$200 - $350,Mens only,New,Web,215,31,3,124.43,5952.6027
+Mens email,3,$200 - $350,Womens only,Existing,Multichannel,228,48,5,276.86,20338.6684
+Mens email,3,$200 - $350,Womens only,Existing,Phone,436,80,4,318.11,43197.9099
+Mens email,3,$200 - $350,Womens only,Existing,Web,406,85,9,586.38,56027.4212
+Mens email,3,$200 - $350,Womens only,New,Multichannel,110,11,0,0.0,0.0
+Mens email,3,$200 - $350,Womens only,New,Phone,221,23,1,118.39,14016.1921
+Mens email,3,$200 - $350,Womens only,New,Web,227,38,1,29.99,899.4001
+Mens email,4,$350 - $500,Both,Existing,Multichannel,108,36,6,931.71,276328.9575
+Mens email,4,$350 - $500,Both,Existing,Phone,93,31,1,112.94,12755.4436
+Mens email,4,$350 - $500,Both,Existing,Web,123,41,1,29.99,899.4001
+Mens email,4,$350 - $500,Both,New,Multichannel,32,7,1,93.22,8689.9684
+Mens email,4,$350 - $500,Both,New,Phone,32,9,1,206.76,42749.6976
+Mens email,4,$350 - $500,Both,New,Web,34,12,1,92.44,8545.1536
+Mens email,4,$350 - $500,Mens only,Existing,Multichannel,203,47,4,689.44,144157.458
+Mens email,4,$350 - $500,Mens only,Existing,Phone,235,56,4,747.67,281042.1051
+Mens email,4,$350 - $500,Mens only,Existing,Web,205,62,3,134.91,7199.5083
+Mens email,4,$350 - $500,Mens only,New,Multichannel,71,12,0,0.0,0.0
+Mens email,4,$350 - $500,Mens only,New,Phone,61,7,0,0.0,0.0
+Mens email,4,$350 - $500,Mens only,New,Web,74,14,2,507.39,132169.2965
+Mens email,4,$350 - $500,Womens only,Existing,Multichannel,202,39,3,344.48,41696.7522
+Mens email,4,$350 - $500,Womens only,Existing,Phone,191,35,3,250.72,38180.5478
+Mens email,4,$350 - $500,Womens only,Existing,Web,227,59,8,1016.01,262313.2455
+Mens email,4,$350 - $500,Womens only,New,Multichannel,55,9,0,0.0,0.0
+Mens email,4,$350 - $500,Womens only,New,Phone,75,14,3,217.41,22665.1395
+Mens email,4,$350 - $500,Womens only,New,Web,76,12,1,33.51,1122.9201
+Mens email,5,$500 - $750,Both,New,Multichannel,180,62,3,276.55,36187.9001
+Mens email,5,$500 - $750,Both,New,Phone,145,50,4,282.88,21072.2952
+Mens email,5,$500 - $750,Both,New,Web,143,32,3,832.37,316419.0797
+Mens email,5,$500 - $750,Mens only,New,Multichannel,230,35,4,412.69,56581.5621
+Mens email,5,$500 - $750,Mens only,New,Phone,183,25,3,364.13,50988.1691
+Mens email,5,$500 - $750,Mens only,New,Web,166,38,1,164.31,26997.7761
+Mens email,5,$500 - $750,Womens only,New,Multichannel,213,29,2,221.27,37487.4385
+Mens email,5,$500 - $750,Womens only,New,Phone,158,22,1,37.87,1434.1369
+Mens email,5,$500 - $750,Womens only,New,Web,179,40,1,29.99,899.4001
+Mens email,6,"$750 - $1,000",Both,New,Multichannel,89,21,2,221.07,24436.0337
+Mens email,6,"$750 - $1,000",Both,New,Phone,80,26,3,134.84,6310.2474
+Mens email,6,"$750 - $1,000",Both,New,Web,84,22,2,60.97,1859.1605
+Mens email,6,"$750 - $1,000",Mens only,New,Multichannel,80,15,2,108.8,6309.0418
+Mens email,6,"$750 - $1,000",Mens only,New,Phone,55,8,1,168.51,28395.6201
+Mens email,6,"$750 - $1,000",Mens only,New,Web,67,12,0,0.0,0.0
+Mens email,6,"$750 - $1,000",Womens only,New,Multichannel,76,15,2,251.02,49753.661
+Mens email,6,"$750 - $1,000",Womens only,New,Phone,52,8,2,207.9,32551.3682
+Mens email,6,"$750 - $1,000",Womens only,New,Web,61,12,2,59.98,1798.8002
+Mens email,7,"$1,000 +",Both,New,Multichannel,72,26,2,77.97,3201.4805
+Mens email,7,"$1,000 +",Both,New,Phone,54,17,1,29.99,899.4001
+Mens email,7,"$1,000 +",Both,New,Web,48,17,3,419.38,95710.5386
+Mens email,7,"$1,000 +",Mens only,New,Multichannel,68,12,0,0.0,0.0
+Mens email,7,"$1,000 +",Mens only,New,Phone,37,11,0,0.0,0.0
+Mens email,7,"$1,000 +",Mens only,New,Web,40,8,0,0.0,0.0
+Mens email,7,"$1,000 +",Womens only,New,Multichannel,66,17,1,143.52,20597.9904
+Mens email,7,"$1,000 +",Womens only,New,Phone,47,12,3,702.43,273024.6109
+Mens email,7,"$1,000 +",Womens only,New,Web,32,2,1,246.94,60979.3636
+Womens email,1,$0 - $100,Mens only,Existing,Phone,955,107,4,813.25,223808.8063
+Womens email,1,$0 - $100,Mens only,Existing,Web,924,136,8,1786.48,550111.1046
+Womens email,1,$0 - $100,Mens only,New,Phone,938,50,3,437.3,66786.0846
+Womens email,1,$0 - $100,Mens only,New,Web,987,85,4,355.49,38679.0373
+Womens email,1,$0 - $100,Womens only,Existing,Phone,987,175,9,1221.95,297372.0061
+Womens email,1,$0 - $100,Womens only,Existing,Web,937,206,14,1448.62,219713.6286
+Womens email,1,$0 - $100,Womens only,New,Phone,960,107,9,1172.27,216771.4019
+Womens email,1,$0 - $100,Womens only,New,Web,946,139,10,1488.11,390513.1661
+Womens email,2,$100 - $200,Mens only,Existing,Phone,656,75,6,801.19,128732.0779
+Womens email,2,$100 - $200,Mens only,Existing,Web,632,67,0,0.0,0.0
+Womens email,2,$100 - $200,Mens only,New,Phone,546,39,2,236.11,29680.5721
+Womens email,2,$100 - $200,Mens only,New,Web,524,53,3,631.87,193028.1281
+Womens email,2,$100 - $200,Womens only,Existing,Phone,633,110,4,360.71,35201.9619
+Womens email,2,$100 - $200,Womens only,Existing,Web,632,138,11,1042.85,163448.1037
+Womens email,2,$100 - $200,Womens only,New,Phone,561,67,4,280.44,37072.8358
+Womens email,2,$100 - $200,Womens only,New,Web,543,82,7,812.68,157647.8002
+Womens email,3,$200 - $350,Both,Existing,Multichannel,86,22,0,0.0,0.0
+Womens email,3,$200 - $350,Both,Existing,Phone,221,58,3,338.35,72854.0057
+Womens email,3,$200 - $350,Both,Existing,Web,215,59,1,47.7,2275.29
+Womens email,3,$200 - $350,Both,New,Multichannel,55,10,0,0.0,0.0
+Womens email,3,$200 - $350,Both,New,Phone,123,27,1,69.99,4898.6001
+Womens email,3,$200 - $350,Both,New,Web,112,25,2,184.19,24677.0401
+Womens email,3,$200 - $350,Mens only,Existing,Multichannel,213,26,4,583.44,140922.7412
+Womens email,3,$200 - $350,Mens only,Existing,Phone,423,56,1,37.27,1389.0529
+Womens email,3,$200 - $350,Mens only,Existing,Web,448,88,4,354.81,63976.4851
+Womens email,3,$200 - $350,Mens only,New,Multichannel,121,7,0,0.0,0.0
+Womens email,3,$200 - $350,Mens only,New,Phone,234,11,0,0.0,0.0
+Womens email,3,$200 - $350,Mens only,New,Web,227,26,2,144.42,13993.625
+Womens email,3,$200 - $350,Womens only,Existing,Multichannel,222,36,2,160.19,17851.4401
+Womens email,3,$200 - $350,Womens only,Existing,Phone,412,75,5,570.45,116574.9455
+Womens email,3,$200 - $350,Womens only,Existing,Web,412,82,0,0.0,0.0
+Womens email,3,$200 - $350,Womens only,New,Multichannel,131,15,1,42.66,1819.8756
+Womens email,3,$200 - $350,Womens only,New,Phone,250,23,0,0.0,0.0
+Womens email,3,$200 - $350,Womens only,New,Web,250,29,0,0.0,0.0
+Womens email,4,$350 - $500,Both,Existing,Multichannel,97,25,2,59.98,1798.8002
+Womens email,4,$350 - $500,Both,Existing,Phone,96,18,1,153.91,23688.2881
+Womens email,4,$350 - $500,Both,Existing,Web,106,20,1,29.99,899.4001
+Womens email,4,$350 - $500,Both,New,Multichannel,41,10,0,0.0,0.0
+Womens email,4,$350 - $500,Both,New,Phone,33,7,0,0.0,0.0
+Womens email,4,$350 - $500,Both,New,Web,37,9,0,0.0,0.0
+Womens email,4,$350 - $500,Mens only,Existing,Multichannel,204,28,1,414.08,171462.2464
+Womens email,4,$350 - $500,Mens only,Existing,Phone,217,28,1,29.99,899.4001
+Womens email,4,$350 - $500,Mens only,Existing,Web,231,44,1,29.99,899.4001
+Womens email,4,$350 - $500,Mens only,New,Multichannel,74,5,1,106.61,11365.6921
+Womens email,4,$350 - $500,Mens only,New,Phone,80,10,0,0.0,0.0
+Womens email,4,$350 - $500,Mens only,New,Web,88,15,0,0.0,0.0
+Womens email,4,$350 - $500,Womens only,Existing,Multichannel,196,51,5,600.34,107550.5652
+Womens email,4,$350 - $500,Womens only,Existing,Phone,223,48,0,0.0,0.0
+Womens email,4,$350 - $500,Womens only,Existing,Web,246,69,4,262.3,24048.8284
+Womens email,4,$350 - $500,Womens only,New,Multichannel,66,11,2,193.18,19989.5044
+Womens email,4,$350 - $500,Womens only,New,Phone,89,12,1,109.35,11957.4225
+Womens email,4,$350 - $500,Womens only,New,Web,64,7,0,0.0,0.0
+Womens email,5,$500 - $750,Both,New,Multichannel,201,61,6,633.79,98472.0853
+Womens email,5,$500 - $750,Both,New,Phone,134,31,2,62.42,1951.105
+Womens email,5,$500 - $750,Both,New,Web,149,42,2,143.79,13849.8401
+Womens email,5,$500 - $750,Mens only,New,Multichannel,251,25,3,218.46,22653.369
+Womens email,5,$500 - $750,Mens only,New,Phone,198,24,2,505.74,128762.6036
+Womens email,5,$500 - $750,Mens only,New,Web,155,20,2,588.34,229930.642
+Womens email,5,$500 - $750,Womens only,New,Multichannel,222,31,3,186.94,17917.6418
+Womens email,5,$500 - $750,Womens only,New,Phone,181,30,3,520.97,91230.5803
+Womens email,5,$500 - $750,Womens only,New,Web,171,28,3,171.88,12075.4622
+Womens email,6,"$750 - $1,000",Both,New,Multichannel,94,30,2,102.7,5914.465
+Womens email,6,"$750 - $1,000",Both,New,Phone,74,10,1,29.99,899.4001
+Womens email,6,"$750 - $1,000",Both,New,Web,78,23,1,55.02,3027.2004
+Womens email,6,"$750 - $1,000",Mens only,New,Multichannel,59,6,1,168.98,28554.2404
+Womens email,6,"$750 - $1,000",Mens only,New,Phone,46,4,1,33.66,1132.9956
+Womens email,6,"$750 - $1,000",Mens only,New,Web,55,6,2,201.34,30260.2226
+Womens email,6,"$750 - $1,000",Womens only,New,Multichannel,75,17,0,0.0,0.0
+Womens email,6,"$750 - $1,000",Womens only,New,Phone,66,19,0,0.0,0.0
+Womens email,6,"$750 - $1,000",Womens only,New,Web,46,9,0,0.0,0.0
+Womens email,7,"$1,000 +",Both,New,Multichannel,69,16,1,499.0,249001.0
+Womens email,7,"$1,000 +",Both,New,Phone,38,10,2,113.25,7831.6277
+Womens email,7,"$1,000 +",Both,New,Web,59,20,3,318.34,41138.6906
+Womens email,7,"$1,000 +",Mens only,New,Multichannel,53,11,1,499.0,249001.0
+Womens email,7,"$1,000 +",Mens only,New,Phone,42,8,2,391.9,76881.25
+Womens email,7,"$1,000 +",Mens only,New,Web,41,7,0,0.0,0.0
+Womens email,7,"$1,000 +",Womens only,New,Multichannel,49,10,1,103.93,10801.4449
+Womens email,7,"$1,000 +",Womens only,New,Phone,38,7,0,0.0,0.0
+Womens email,7,"$1,000 +",Womens only,New,Web,39,5,1,76.16,5800.3456

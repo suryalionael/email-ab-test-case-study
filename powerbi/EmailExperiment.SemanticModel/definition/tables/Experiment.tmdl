@@ -1,0 +1,236 @@
+/// Randomised email test, summed to one row per arm and customer profile.
+table Experiment
+	lineageTag: c80e0fdb-7806-54e8-8dfd-e2718e81831a
+
+	/// Customers assigned to the arm.
+	measure Customers = SUM ( Experiment[customer_count] )
+		formatString: #,0
+		lineageTag: 370f26e1-a19b-56ae-b0a9-397e94c0e44d
+
+	/// Customers who visited the site within two weeks.
+	measure Visitors = SUM ( Experiment[visitor_count] )
+		formatString: #,0
+		lineageTag: f11f9cf7-e910-5490-8203-5f62e0472348
+
+	/// Customers who bought within two weeks.
+	measure Buyers = SUM ( Experiment[buyer_count] )
+		formatString: #,0
+		lineageTag: 0728af7a-cfd5-557b-a212-9797d2db92b1
+
+	/// Two-week spend.
+	measure Revenue = SUM ( Experiment[revenue_total] )
+		formatString: \$#,0
+		lineageTag: 6d1b3560-7365-5ab5-afcf-920e7d7e7096
+
+	/// PRIMARY. Buyers / customers assigned.
+	measure 'Conversion rate' = DIVIDE ( [Buyers], [Customers] )
+		formatString: 0.00%
+		lineageTag: 73ae7c8c-86bc-5724-bb75-b668b92d821e
+
+	/// GUARDRAIL. Revenue / customers assigned.
+	measure 'Revenue per customer' = DIVIDE ( [Revenue], [Customers] )
+		formatString: \$0.00
+		lineageTag: e775745c-10b3-59a6-8bbe-363953e4dba5
+
+	/// COUNTER. Falls if the email attracts clicks that do not buy.
+	measure 'Conversion per visitor' = DIVIDE ( [Buyers], [Visitors] )
+		formatString: 0.0%
+		lineageTag: 62f323ed-e1c0-5ad2-a098-69fc663cbc08
+
+	/// COUNTER. Falls if extra orders are smaller.
+	measure 'Average order value' = DIVIDE ( [Revenue], [Buyers] )
+		formatString: \$0.00
+		lineageTag: daf9010b-c755-52e9-bb34-613a74b82437
+
+	/// Lower 95% bound of one arm's conversion rate.
+	measure 'Wilson low' =
+			VAR z = 1.959964
+			VAR n = [Customers]
+			VAR p = [Conversion rate]
+			RETURN
+				IF ( n > 0, ( p + z ^ 2 / ( 2 * n ) - z * SQRT ( p * ( 1 - p ) / n + z ^ 2 / ( 4 * n ^ 2 ) ) ) / ( 1 + z ^ 2 / n ) )
+		formatString: 0.00%
+		isHidden
+		lineageTag: f572c0dd-10f4-5ed0-a7ed-3bc088ca29ad
+
+	/// Upper 95% bound of one arm's conversion rate.
+	measure 'Wilson high' =
+			VAR z = 1.959964
+			VAR n = [Customers]
+			VAR p = [Conversion rate]
+			RETURN
+				IF ( n > 0, ( p + z ^ 2 / ( 2 * n ) + z * SQRT ( p * ( 1 - p ) / n + z ^ 2 / ( 4 * n ^ 2 ) ) ) / ( 1 + z ^ 2 / n ) )
+		formatString: 0.00%
+		isHidden
+		lineageTag: 66b1362a-435b-51d5-a5c0-6ac777c6ebfb
+
+	/// Conversion rate minus control, in percentage points.
+	measure 'Conversion lift' =
+			IF (
+				SELECTEDVALUE ( Experiment[Arm] ) IN { "Mens email", "Womens email" },
+				[Conversion rate] - CALCULATE ( [Conversion rate], Experiment[Arm] = "Control" )
+			)
+		formatString: +0.00%;-0.00%;0.00%
+		lineageTag: 917de7d3-38cf-5c2c-a9ea-467c2ca36865
+
+	/// Lower 95% bound of the lift, Newcombe method.
+	measure 'Lift low' =
+			IF (
+				SELECTEDVALUE ( Experiment[Arm] ) IN { "Mens email", "Womens email" },
+				[Conversion lift] - SQRT ( ( [Conversion rate] - [Wilson low] ) ^ 2 + ( CALCULATE ( [Wilson high], Experiment[Arm] = "Control" ) - CALCULATE ( [Conversion rate], Experiment[Arm] = "Control" ) ) ^ 2 )
+			)
+		formatString: +0.00%;-0.00%;0.00%
+		lineageTag: 9c79fd30-29e2-5f42-80d2-85e749d302dd
+
+	/// Upper 95% bound of the lift, Newcombe method.
+	measure 'Lift high' =
+			IF (
+				SELECTEDVALUE ( Experiment[Arm] ) IN { "Mens email", "Womens email" },
+				[Conversion lift] + SQRT ( ( [Wilson high] - [Conversion rate] ) ^ 2 + ( CALCULATE ( [Conversion rate], Experiment[Arm] = "Control" ) - CALCULATE ( [Wilson low], Experiment[Arm] = "Control" ) ) ^ 2 )
+			)
+		formatString: +0.00%;-0.00%;0.00%
+		lineageTag: 3813bb04-ecc3-576d-aa3d-ee1f81c0b1d6
+
+	/// Squared standard error of revenue per customer.
+	measure 'Revenue variance of mean' =
+			VAR n = [Customers]
+			VAR m = [Revenue per customer]
+			RETURN
+				DIVIDE ( DIVIDE ( SUM ( Experiment[spend_squared] ) - n * m ^ 2, n - 1 ), n )
+		formatString: 0.000000
+		isHidden
+		lineageTag: b6536e8d-988e-5d8a-8a79-f417b5216390
+
+	/// Revenue per customer minus control.
+	measure 'Revenue lift' =
+			IF (
+				SELECTEDVALUE ( Experiment[Arm] ) IN { "Mens email", "Womens email" },
+				[Revenue per customer] - CALCULATE ( [Revenue per customer], Experiment[Arm] = "Control" )
+			)
+		formatString: +\$0.00;-\$0.00;\$0.00
+		lineageTag: 13c28647-027e-558f-9568-f54dc211af35
+
+	/// Lower 95% bound. The guardrail passes above -$0.10.
+	measure 'Revenue lift low' =
+			IF (
+				SELECTEDVALUE ( Experiment[Arm] ) IN { "Mens email", "Womens email" },
+				[Revenue lift] - 1.959964 * SQRT ( [Revenue variance of mean] + CALCULATE ( [Revenue variance of mean], Experiment[Arm] = "Control" ) )
+			)
+		formatString: +\$0.00;-\$0.00;\$0.00
+		lineageTag: 9a1cce65-eced-5ba3-b468-3f14ff54bae3
+
+	/// Based on uncorrected 95% intervals. Exploratory when a slicer is active.
+	measure Verdict =
+			IF (
+				SELECTEDVALUE ( Experiment[Arm] ) IN { "Mens email", "Womens email" },
+				SWITCH (
+					TRUE (),
+					[Lift low] > 0 && [Revenue lift low] > -0.10, "Better than no email",
+					[Lift low] > 0, "Better, but revenue at risk",
+					[Lift high] < 0, "Worse than no email",
+					"No clear difference"
+				)
+			)
+		lineageTag: be949989-3806-536c-bd1b-7e28449bf0c3
+
+	/// Men's email conversion lift over control.
+	measure 'Mens lift' = CALCULATE ( [Conversion lift], Experiment[Arm] = "Mens email" )
+		formatString: +0.00%;-0.00%;0.00%
+		lineageTag: 8aafdbd6-fe05-5d1e-89e3-29531f874a57
+
+	/// Women's email conversion lift over control.
+	measure 'Womens lift' = CALCULATE ( [Conversion lift], Experiment[Arm] = "Womens email" )
+		formatString: +0.00%;-0.00%;0.00%
+		lineageTag: e1a9211e-9789-5b2b-b328-b836d5a10282
+
+	/// 95% interval for the Men's email conversion lift.
+	measure 'Mens lift range' = FORMAT ( CALCULATE ( [Lift low], Experiment[Arm] = "Mens email" ), "+0.00%;-0.00%" ) & " to " & FORMAT ( CALCULATE ( [Lift high], Experiment[Arm] = "Mens email" ), "+0.00%;-0.00%" )
+		lineageTag: cdf07b8a-12b1-5634-98b8-be21350c6fc6
+
+	/// Men's email revenue per customer over control.
+	measure 'Mens revenue lift' = CALCULATE ( [Revenue lift], Experiment[Arm] = "Mens email" )
+		formatString: +\$0.00;-\$0.00;\$0.00
+		lineageTag: ad54abb8-4784-5315-be0f-30755e395e04
+
+	column Arm
+		dataType: string
+		lineageTag: f5af4cf4-92dd-5b92-b7cc-d76cd028c4f8
+		summarizeBy: none
+		sourceColumn: Arm
+
+	column 'Past spend order'
+		dataType: int64
+		isHidden
+		lineageTag: 7b30a0cd-7576-578a-8857-348a806445c4
+		summarizeBy: none
+		sourceColumn: Past spend order
+
+	column 'Past spend'
+		dataType: string
+		lineageTag: 3d6a7882-9cad-5ee2-b239-223f3f32c74d
+		summarizeBy: none
+		sourceColumn: Past spend
+		sortByColumn: 'Past spend order'
+
+	column 'Past category'
+		dataType: string
+		lineageTag: e3ddb7c8-f975-5fa6-b0b2-396d1529c36f
+		summarizeBy: none
+		sourceColumn: Past category
+
+	column 'Customer type'
+		dataType: string
+		lineageTag: e424ed86-6f3e-5f23-8719-bcee4fce6e33
+		summarizeBy: none
+		sourceColumn: Customer type
+
+	column Channel
+		dataType: string
+		lineageTag: 0ea775c9-adc8-5f61-aca5-986769e57fb2
+		summarizeBy: none
+		sourceColumn: Channel
+
+	column customer_count
+		dataType: int64
+		isHidden
+		lineageTag: ff7b181d-b334-57df-a648-00f450a7e9f8
+		summarizeBy: none
+		sourceColumn: customer_count
+
+	column visitor_count
+		dataType: int64
+		isHidden
+		lineageTag: 99a83e35-5eec-540d-9401-b7b756a879ea
+		summarizeBy: none
+		sourceColumn: visitor_count
+
+	column buyer_count
+		dataType: int64
+		isHidden
+		lineageTag: 8cf58892-d9b0-5b15-b9d9-f805063f8953
+		summarizeBy: none
+		sourceColumn: buyer_count
+
+	column revenue_total
+		dataType: double
+		isHidden
+		lineageTag: 44ef3ae4-4416-5e9f-ac4b-fdae484f0cd2
+		summarizeBy: none
+		sourceColumn: revenue_total
+
+	column spend_squared
+		dataType: double
+		isHidden
+		lineageTag: 137d7039-0835-5424-9432-18c978290e7e
+		summarizeBy: none
+		sourceColumn: spend_squared
+
+	partition Experiment = m
+		mode: import
+		source =
+				let
+					Rows = Json.Document(Binary.Decompress(Binary.FromText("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", BinaryEncoding.Base64), Compression.Deflate)),
+					Source = Table.FromRows(Rows, {"Arm", "Past spend order", "Past spend", "Past category", "Customer type", "Channel", "customer_count", "visitor_count", "buyer_count", "revenue_total", "spend_squared"}),
+					Typed = Table.TransformColumnTypes(Source, {{"Arm", type text}, {"Past spend order", Int64.Type}, {"Past spend", type text}, {"Past category", type text}, {"Customer type", type text}, {"Channel", type text}, {"customer_count", Int64.Type}, {"visitor_count", Int64.Type}, {"buyer_count", Int64.Type}, {"revenue_total", type number}, {"spend_squared", type number}}, "en-US")
+				in
+					Typed

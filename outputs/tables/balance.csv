@@ -1,0 +1,61 @@
+column,comparison,std_difference
+recency_months,Mens email vs Control,0.0068
+recency_months,Womens email vs Control,0.0052
+recency_months,Mens email vs Womens email,0.0016
+past_spend,Mens email vs Control,0.0076
+past_spend,Womens email vs Control,0.0065
+past_spend,Mens email vs Womens email,0.0012
+past_category: Both,Mens email vs Control,0.005
+past_category: Both,Womens email vs Control,-0.0061
+past_category: Both,Mens email vs Womens email,0.0111
+past_category: Mens only,Mens email vs Control,-0.0076
+past_category: Mens only,Womens email vs Control,-0.0049
+past_category: Mens only,Mens email vs Womens email,-0.0026
+past_category: Womens only,Mens email vs Control,0.0046
+past_category: Womens only,Womens email vs Control,0.0086
+past_category: Womens only,Mens email vs Womens email,-0.004
+customer_type: Existing,Mens email vs Control,0.0009
+customer_type: Existing,Womens email vs Control,-0.0026
+customer_type: Existing,Mens email vs Womens email,0.0034
+customer_type: New,Mens email vs Control,-0.0009
+customer_type: New,Womens email vs Control,0.0026
+customer_type: New,Mens email vs Womens email,-0.0034
+channel: Multichannel,Mens email vs Control,-0.0042
+channel: Multichannel,Womens email vs Control,-0.0053
+channel: Multichannel,Mens email vs Womens email,0.0011
+channel: Phone,Mens email vs Control,-0.0083
+channel: Phone,Womens email vs Control,0.0086
+channel: Phone,Mens email vs Womens email,-0.0169
+channel: Web,Mens email vs Control,0.011
+channel: Web,Womens email vs Control,-0.0051
+channel: Web,Mens email vs Womens email,0.0162
+area_type: Rural,Mens email vs Control,0.0137
+area_type: Rural,Womens email vs Control,0.004
+area_type: Rural,Mens email vs Womens email,0.0097
+area_type: Suburban,Mens email vs Control,-0.0117
+area_type: Suburban,Womens email vs Control,-0.0011
+area_type: Suburban,Mens email vs Womens email,-0.0107
+area_type: Urban,Mens email vs Control,0.002
+area_type: Urban,Womens email vs Control,-0.0018
+area_type: Urban,Mens email vs Womens email,0.0037
+past_spend_band: $0 - $100,Mens email vs Control,0.0109
+past_spend_band: $0 - $100,Womens email vs Control,-0.0007
+past_spend_band: $0 - $100,Mens email vs Womens email,0.0116
+"past_spend_band: $1,000 +",Mens email vs Control,0.0158
+"past_spend_band: $1,000 +",Womens email vs Control,0.0035
+"past_spend_band: $1,000 +",Mens email vs Womens email,0.0123
+past_spend_band: $100 - $200,Mens email vs Control,-0.0164
+past_spend_band: $100 - $200,Womens email vs Control,-0.0143
+past_spend_band: $100 - $200,Mens email vs Womens email,-0.0021
+past_spend_band: $200 - $350,Mens email vs Control,0.0055
+past_spend_band: $200 - $350,Womens email vs Control,0.0114
+past_spend_band: $200 - $350,Mens email vs Womens email,-0.0059
+past_spend_band: $350 - $500,Mens email vs Control,-0.0043
+past_spend_band: $350 - $500,Womens email vs Control,0.0087
+past_spend_band: $350 - $500,Mens email vs Womens email,-0.0129
+past_spend_band: $500 - $750,Mens email vs Control,-0.0097
+past_spend_band: $500 - $750,Womens email vs Control,0.0006
+past_spend_band: $500 - $750,Mens email vs Womens email,-0.0104
+"past_spend_band: $750 - $1,000",Mens email vs Control,0.0061
+"past_spend_band: $750 - $1,000",Womens email vs Control,-0.0088
+"past_spend_band: $750 - $1,000",Mens email vs Womens email,0.0149

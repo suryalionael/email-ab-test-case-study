@@ -1,0 +1,4 @@
+baseline,customers_per_arm,min_detectable_lift,min_detectable_relative,needed_for_10pct_relative_lift
+0.005,21306,0.002467,0.4935,437393
+0.01,21306,0.003369,0.3369,217542
+0.02,21306,0.00463,0.2315,107616
